@@ -308,199 +308,268 @@ body {
 
 
 /* =========================================
-   TEAM MEMBERS
+   OUR TEAM SECTION
 ========================================= */
 
-.team-container {
+.team {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px 0;
+}
+
+
+/* =========================================
+   TEAM INTRODUCTION
+========================================= */
+
+.team-intro {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 40px;
+    align-items: start;
+
+    margin-bottom: 80px;
+}
+
+.team-intro h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.team-description {
+    max-width: 900px;
+    margin-left: 100px;
+}
+
+.team-description p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   FIRST ROW - MAIN TEAM
+========================================= */
+
+.team-main-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 40px;
+    gap: 30px;
 }
 
 
-/* INDIVIDUAL TEAM MEMBER */
+/* MAIN TEAM MEMBER */
 
-.team-member {
+.team-main-member {
     min-width: 0;
-    height: auto;
-    background-color: transparent;
-    border-radius: 0;
-    overflow: visible;
+    padding-right: 20px;
+}
+
+.team-main-member:not(:last-child) {
+    border-right: 2px solid #d9d9d9;
 }
 
 
-/* VERTICAL SEPARATORS */
+/* MAIN TEAM IMAGES */
 
-.team-member:not(:first-child) {
-    border-left: 2px solid #d9d9d9;
-    padding-left: 40px;
-    margin-left: -20px;
-}
-
-
-/* TEAM IMAGES */
-
-.team-member img {
+.team-main-member img {
     display: block;
-
     width: 100%;
-    height: 430px;
-
+    height: 400px;
     object-fit: cover;
     object-position: center;
-
     border-radius: 12px;
 }
 
 
-/* TEAM MEMBER INFORMATION */
+/* =========================================
+   TEAM MEMBER INFORMATION
+========================================= */
 
-.team-info {
-    margin-top: 25px;
+.team-member-info {
+    margin-top: 15px;
 }
 
-.team-info h3 {
-    font-size: 20px;
+.team-main-member .team-member-info h3 {
+    font-size: 22px;
     font-weight: bold;
 }
 
-.team-info p {
+.team-main-member .team-member-info p {
     font-size: 16px;
-    line-height: 1.3;
 }
 
 
 /* =========================================
-   RESPONSIVE DESIGN
+   HORIZONTAL DIVIDER
 ========================================= */
 
-@media (max-width: 768px) {
+.team-divider {
+    width: 100%;
+
+    border: none;
+    border-top: 2px solid #d9d9d9;
+
+    margin: 35px 0;
+}
+
+
+/* =========================================
+   SECOND ROW - ADDITIONAL TEAM
+========================================= */
+
+.team-secondary-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* SECONDARY TEAM MEMBER */
+
+.team-secondary-member {
+    min-width: 0;
+    padding-right: 10px;
+}
+
+.team-secondary-member:not(:last-child) {
+    border-right: 2px solid #d9d9d9;
+}
+
+
+/* SECONDARY TEAM IMAGES */
+
+.team-secondary-member img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    background-color: #ac999f;
+}
+
+
+/* SECONDARY TEAM INFORMATION */
+
+.team-secondary-member .team-member-info {
+    margin-top: 10px;
+}
+
+.team-secondary-member .team-member-info h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.team-secondary-member .team-member-info p {
+    font-size: 16px;
+}
+/* LAST TEAM MEMBER - LOGO PLACEHOLDER */
+
+.team-secondary-member:last-child img {
+    object-fit: contain;
+    padding: 15px;
+    background-color: #ac999f;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
 
     .team {
-        width: 90%;
-        margin: 50px auto;
-
-        padding: 25px 0;
+        width: 95%;
     }
 
-
-    /* INTRODUCTION */
-
     .team-intro {
-        flex-direction: column;
-        align-items: flex-start;
-
-        gap: 20px;
-
-        margin-bottom: 30px;
+        grid-template-columns: 150px 1fr;
+        gap: 25px;
+        margin-bottom: 50px;
     }
 
     .team-intro h2 {
-        font-size: 40px;
+        font-size: 45px;
     }
 
-    .team-intro h2 br {
-        display: none;
-    }
-
-    .team-intro p {
+    .team-description p {
         font-size: 14px;
-        line-height: 1.5;
     }
 
-
-    /* TEAM MEMBERS */
-
-    .team-container {
-        grid-template-columns: 1fr;
-        gap: 30px;
+    .team-main-grid {
+        gap: 20px;
     }
 
-    .team-member {
-        width: 100%;
-        padding-bottom: 25px;
-
-        border-bottom: 1px solid #d9d9d9;
+    .team-main-member {
+        padding-right: 10px;
     }
 
-    .team-member:not(:first-child) {
-        border-left: none;
-        padding-left: 0;
-        margin-left: 0;
+    .team-main-member img {
+        height: 280px;
     }
 
-    .team-member:last-child {
-        border-bottom: none;
+    .team-secondary-grid {
+        gap: 12px;
     }
 
-    .team-member img {
-        height: 400px;
-    }
-
-    .team-info {
-        margin-top: 15px;
-    }
-
-    .team-info h3 {
-        font-size: 18px;
-    }
-
-    .team-info p {
-        font-size: 14px;
+    .team-secondary-member img {
+        height: 150px;
     }
 
 }
 
 
 /* =========================================
-   MAIN FOOTER
-========================================= */
-
-.main-footer {
-    width: 100%;
-    min-height: 146px;
-    background-color: #dcc5c5;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-
-
-
-
-
-/* =========================================
-   RESPONSIVE DESIGN
-   TABLETS AND MOBILE
+   MOBILE RESPONSIVENESS
 ========================================= */
 
 @media (max-width: 600px) {
 
-    /* NAVIGATION */
+    /* =========================================
+       NAVIGATION
+    ========================================= */
 
     .navbar {
         height: auto;
         min-height: 65px;
 
-        flex-wrap: wrap;
-        justify-content: center;
+        flex-wrap: nowrap;
+        justify-content: space-between;
 
-        gap: 12px;
-
-        padding: 12px;
+        gap: 5px;
+        padding: 10px 8px;
     }
 
-    .navbar a {
-        font-size: 10px;
+    .navbar > a {
+        width: auto;
+        flex: 0 1 auto;
+
+        font-size: clamp(7px, 1.8vw, 11px);
+        text-align: center;
+        white-space: nowrap;
     }
 
-    .logo {
+    .navbar-logo {
+        flex: 0 0 auto !important;
+        width: auto !important;
+
+        order: 0 !important;
+        margin: 0 !important;
+    }
+
+    .navbar .logo {
         width: 45px;
+        height: auto;
     }
 
 
-    /* HERO */
+    /* =========================================
+       HERO SECTION
+    ========================================= */
 
     .hero {
         height: 180px;
@@ -511,18 +580,18 @@ body {
     }
 
 
-    /* ABOUT */
+    /* =========================================
+       ABOUT US
+    ========================================= */
 
     .about {
         width: 90%;
-
         padding-top: 25px;
         padding-bottom: 30px;
     }
 
     .about-container {
         flex-direction: column;
-
         gap: 20px;
     }
 
@@ -537,7 +606,6 @@ body {
     .about-text p {
         font-size: 13px;
         line-height: 1.5;
-
         margin-bottom: 12px;
     }
 
@@ -546,23 +614,23 @@ body {
     }
 
     .about-image img {
+        width: 100%;
         height: auto;
     }
 
 
-    /* MISSION / VISION / VALUES */
+    /* =========================================
+       MISSION / VISION / VALUES
+    ========================================= */
 
     .cards {
         flex-direction: column;
-
         gap: 15px;
-
         margin-top: 25px;
     }
 
     .card {
         width: 100%;
-
         padding: 15px;
     }
 
@@ -576,7 +644,9 @@ body {
     }
 
 
-    /* BIBLE VERSE */
+    /* =========================================
+       BIBLE VERSE
+    ========================================= */
 
     .bible-verse {
         padding: 25px 20px;
@@ -588,7 +658,9 @@ body {
     }
 
 
-    /* DONATION */
+    /* =========================================
+       DONATION SECTION
+    ========================================= */
 
     .donation {
         width: 90%;
@@ -605,7 +677,9 @@ body {
     }
 
 
-    /* BANK DETAILS */
+    /* =========================================
+       BANK DETAILS
+    ========================================= */
 
     .bank-details {
         padding: 10px 15px;
@@ -628,70 +702,177 @@ body {
 
 
     /* =========================================
-   OUR TEAM - MOBILE
-========================================= */
+       OUR TEAM - MOBILE
+    ========================================= */
 
-@media (max-width: 768px) {
+    /* MAIN TEAM SECTION */
 
-    .team-container {
-        display: grid;
-        grid-template-columns: 1fr;
+    .team {
+        width: 90%;
+        max-width: 100%;
 
-        width: 100%;
-        max-width: 500px;
-
-        gap: 35px;
-        margin: 25px auto 0;
+        margin: 30px auto;
+        padding: 25px 0;
     }
 
-    .team-member,
-    .team-member:not(:first-child) {
-        width: 100%;
-        min-width: 0;
-        height: auto;
 
-        padding: 0 0 25px;
+    /* TEAM INTRODUCTION */
+
+    .team-intro {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        width: 100%;
+        gap: 15px;
+
+        margin-bottom: 35px;
+    }
+
+    .team-intro h2 {
+        width: 100%;
+
+        font-size: 24px;
+        line-height: 1.2;
+
         margin: 0;
-
-        border-left: none;
-        border-bottom: 1px solid #d9d9d9;
-
-        background: transparent;
-        overflow: visible;
     }
 
-    .team-member:last-child {
-        border-bottom: none;
+    .team-intro h2 br {
+        display: none;
     }
 
-    .team-member img {
+
+    /* TEAM DESCRIPTION */
+
+    .team-description {
+        width: 100%;
+        max-width: 100%;
+
+        margin: 0;
+        padding: 0;
+    }
+
+    .team-description p {
+        font-size: 13px;
+        line-height: 1.5;
+
+        margin: 0 0 12px;
+        text-align: left;
+    }
+
+    .team-description p:last-child {
+        margin-bottom: 0;
+    }
+
+
+    /* =========================================
+       FIRST ROW - 3 MAIN TEAM MEMBERS
+    ========================================= */
+
+    .team-main-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        width: 100%;
+        gap: 8px;
+    }
+
+    .team-main-member {
+        min-width: 0;
+        padding-right: 5px;
+    }
+
+    .team-main-member img {
         display: block;
 
         width: 100%;
-        height: 350px;
+        height: 150px;
 
         object-fit: cover;
         object-position: center;
 
-        border-radius: 12px;
+        border-radius: 7px;
     }
 
-    .team-info {
-        margin-top: 15px;
+    .team-main-member .team-member-info {
+        margin-top: 8px;
     }
 
-    .team-info h3 {
-        font-size: 19px;
+    .team-main-member .team-member-info h3 {
+        font-size: 12px;
+        line-height: 1.2;
+
+        overflow-wrap: anywhere;
+    }
+
+    .team-main-member .team-member-info p {
+        font-size: 10px;
         line-height: 1.3;
     }
 
-    .team-info p {
-        font-size: 15px;
+
+    /* =========================================
+       HORIZONTAL DIVIDER
+    ========================================= */
+
+    .team-divider {
+        width: 100%;
+        margin: 25px 0;
     }
-}
 
 
-    /* READ MORE BUTTON */
+    /* =========================================
+       SECOND ROW - 5 TEAM MEMBERS
+    ========================================= */
+
+    .team-secondary-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+
+        width: 100%;
+        gap: 5px;
+    }
+
+    .team-secondary-member {
+        min-width: 0;
+        padding-right: 3px;
+    }
+
+    .team-secondary-member img {
+        display: block;
+
+        width: 100%;
+        height: 90px;
+
+        object-fit: cover;
+        object-position: center;
+
+        border-radius: 5px;
+    }
+
+    .team-secondary-member .team-member-info {
+        margin-top: 6px;
+    }
+
+    .team-secondary-member .team-member-info h3 {
+        font-size: 9px;
+        line-height: 1.2;
+
+        overflow-wrap: anywhere;
+    }
+
+    .team-secondary-member .team-member-info p {
+        font-size: 8px;
+        line-height: 1.2;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* =========================================
+       READ MORE BUTTON
+    ========================================= */
 
     .read-more {
         width: 200px;
@@ -700,11 +881,79 @@ body {
     }
 
 
-    /* FOOTER */
+    /* =========================================
+       FOOTER - MOBILE
+    ========================================= */
+
     .main-footer {
         width: 100%;
         height: 100px;
+        min-height: 0;
+
         background-color: #dcc5c5;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    /* MAIN TEAM PHOTOS */
+
+    .team-main-member img {
+        height: 130px;
+    }
+
+    /* SECONDARY TEAM PHOTOS */
+
+    .team-secondary-member img {
+        height: 75px;
+    }
+
+    /* MAIN TEAM NAMES */
+
+    .team-main-member .team-member-info h3 {
+        font-size: 11px;
+    }
+
+    /* SECONDARY TEAM NAMES */
+
+    .team-secondary-member .team-member-info h3 {
+        font-size: 8px;
+    }
+
+}
+
+
+/* =========================================
+   MAIN FOOTER - DESKTOP
+========================================= */
+
+.main-footer {
+    width: 100%;
+    min-height: 146px;
+
+    background-color: #dcc5c5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   FOOTER - MOBILE OVERRIDE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .main-footer {
+        height: 100px;
+        min-height: 0;
     }
 
 }

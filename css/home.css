@@ -252,20 +252,20 @@ body {
 
 /* RIGHT SIDE: ANBI LOGO */
 
-.donation-logo {
-    flex-shrink: 0;
+/* ANBI LOGO */
 
+.donation-logo {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
 }
 
 .donation-logo img {
     display: block;
-
     width: 90px;
+    max-width: 100%;
     height: auto;
-
     object-fit: contain;
 }
 
@@ -728,7 +728,7 @@ body {
         line-height: 1.5;
     }
     
-    /* DONATION HEADER - TABLET & MOBILE */
+    /* ANBI LOGO - MOBILE AND TABLET */
 
     @media (max-width: 1024px) {
 
@@ -745,12 +745,12 @@ body {
 
         .donation-logo {
             width: 100%;
-            display: flex;
             justify-content: flex-start;
         }
 
         .donation-logo img {
             width: 90px;
+            max-width: 100%;
             height: auto;
         }
 

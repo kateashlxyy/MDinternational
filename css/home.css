@@ -169,7 +169,34 @@ body {
     margin-bottom: 12px;
 }
 
+/* ABOUT US - SOCIAL MEDIA ICONS */
 
+.about-socials {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.about-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+}
+
+.about-socials img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.about-socials a:hover img {
+    transform: scale(1.1);
+}
 
 
 
@@ -268,7 +295,35 @@ body {
     height: auto;
     object-fit: contain;
 }
+/* =========================================
+   ANBI LOGO AND INFORMATION
+========================================= */
 
+.donation-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.donation-logo img {
+    width: 90px;
+    height: auto;
+    object-fit: contain;
+}
+
+.anbi-info {
+    margin-top: 8px;
+    text-align: center;
+}
+
+.anbi-info p {
+    font-size: 11px;
+    line-height: 1.2;
+    margin: 0;
+    color: black;
+}
 
 /* =========================================
    BANK DETAILS
